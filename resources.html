@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Resources — Dead Parents Society</title>
+  <title>Resources | Dead Parents Society</title>
   <meta name="description" content="Helpful resources for grief, loss, and mental health support in Australia." />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -30,6 +30,15 @@
     <p class="hero-eyebrow">Resources</p>
     <h1>Things that might help</h1>
     <p class="hero-lead">A curated list of support services, reading, and other resources for people navigating grief. They are recommended by our members and we regularly update this list with new materials.</p>
+    <ul class="jump-links" aria-label="Jump to a section">
+      <li><a href="#help-now">Help right now</a></li>
+      <li><a href="#talk">Talk to someone</a></li>
+      <li><a href="#been-there">People who've been there</a></li>
+      <li><a href="#do-something">Do something with my grief</a></li>
+      <li><a href="#break">A break</a></li>
+      <li><a href="#how-they-died">How your parent died</a></li>
+      <li><a href="#practical">Practical support</a></li>
+    </ul>
   </div>
 </section>
 
@@ -39,8 +48,7 @@
   </svg>
 </div>
 
-<!-- CRISIS -->
-<section class="band">
+<section id="help-now" class="band">
   <div class="container">
     <h2>If you need help right now</h2>
     <p>DPS is a peer support group, not a crisis service. If you're struggling and need to talk to someone urgently, please reach out to one of these services.</p>
@@ -49,19 +57,19 @@
       <a href="https://www.lifeline.org.au" class="resource-link" target="_blank" rel="noopener">
         <span class="resource-link-icon">📞</span>
         <div class="resource-link-text">
-          <strong>Lifeline — 13 11 14</strong>
+          <strong>Lifeline: 13 11 14</strong>
           <span>24/7 crisis support and suicide prevention. Call, chat online, or text 0477 13 11 14.</span>
         </div>
       </a>
       <a href="https://www.beyondblue.org.au" class="resource-link" target="_blank" rel="noopener">
-        <span class="resource-link-icon">💙</span>
+        <span class="resource-link-icon">📞</span>
         <div class="resource-link-text">
-          <strong>Beyond Blue — 1300 22 4636</strong>
+          <strong>Beyond Blue: 1300 22 4636</strong>
           <span>Support for anxiety, depression and related conditions. Available 24/7 by phone, chat, and email.</span>
         </div>
       </a>
       <a href="https://www.headspace.org.au" class="resource-link" target="_blank" rel="noopener">
-        <span class="resource-link-icon">🧠</span>
+        <span class="resource-link-icon">💬</span>
         <div class="resource-link-text">
           <strong>headspace</strong>
           <span>Mental health support specifically for young people aged 12–25. Centres across Australia and online options.</span>
@@ -71,35 +79,35 @@
   </div>
 </section>
 
-<div class="wave-divider" style="transform: rotate(180deg); background: var(--parchment);">
-  <svg viewBox="0 0 1200 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0,16 C150,32 350,0 600,16 C850,32 1050,0 1200,16 L1200,32 L0,32 Z" fill="#EDE6DC"/>
-  </svg>
-</div>
-
-<!-- GRIEF SUPPORT -->
-<section>
+<section id="talk">
   <div class="container">
-    <h2>Grief support services</h2>
+    <h2>I want to talk to someone</h2>
     <p>These organisations specialise in bereavement and loss and are a good place to find 1-1 support and therapy.</p>
 
     <div class="resource-list">
+      <a href="https://griefline.org.au/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📞</span>
+        <div class="resource-link-text">
+          <strong>Griefline: 1300 845 745</strong>
+          <span>Free telephone support for anyone experiencing grief and loss, anywhere in Australia.</span>
+        </div>
+      </a>
       <a href="https://www.canberragriefcentre.com.au/" class="resource-link" target="_blank" rel="noopener">
-        <span class="resource-link-icon">🌿</span>
+        <span class="resource-link-icon">💬</span>
         <div class="resource-link-text">
           <strong>Canberra Grief Centre</strong>
           <span>Provides services to support grief, bereavement and trauma associated with a loss. In person support available in Canberra.</span>
         </div>
       </a>
       <a href="https://www.grief.org.au/" class="resource-link" target="_blank" rel="noopener">
-        <span class="resource-link-icon">🌿</span>
+        <span class="resource-link-icon">💬</span>
         <div class="resource-link-text">
           <strong>Grief Australia</strong>
           <span>Free grief support services for Australians, including telephone support and referrals to local counsellors.</span>
         </div>
       </a>
       <a href="https://nalag.org.au/" class="resource-link" target="_blank" rel="noopener">
-        <span class="resource-link-icon">🌿</span>
+        <span class="resource-link-icon">💬</span>
         <div class="resource-link-text">
           <strong>National Association for Loss and Grief (NALAG)</strong>
           <span>Free grief support to individuals, groups and communities across Australia in response to loss, grief and trauma. In person support available in Dubbo, Mudgee and Hunter NSW.</span>
@@ -109,44 +117,257 @@
   </div>
 </section>
 
-<!-- READING -->
-<section class="band">
+<section id="been-there" class="band">
   <div class="container">
-    <h2>Reading on grief</h2>
-    <p>Books that we have found actually helpful.</p>
+    <h2>I want to hear from people who've been there</h2>
+    <p>Books, podcasts and videos that we have found actually helpful.</p>
 
-    <div class="accordion-item">
-      <button class="accordion-btn" onclick="toggleAccordion(this)">
-        <em>You Are Not Alone</em> — Cariad Lloyd
-        <span class="accordion-icon">+</span>
-      </button>
-      <div class="accordion-content">
-        <p>After her father died when she was 15, Cariad spent a long time finding her identity beyond being the girl whose dad died.</p>
-      </div>
+    <div class="resource-list">
+      <a href="https://cariadlloyd.com/book" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📖</span>
+        <div class="resource-link-text">
+          <strong><em>You Are Not Alone</em> by Cariad Lloyd</strong>
+          <span>After her father died when she was 15, Cariad spent a long time finding her identity beyond being the girl whose dad died.</span>
+        </div>
+      </a>
+      <a href="https://cariadlloyd.com/griefcast" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎧</span>
+        <div class="resource-link-text">
+          <strong>Griefcast</strong>
+          <span>Cariad Lloyd's podcast where comedians and other guests talk about the people they've lost. Funnier than you'd expect.</span>
+        </div>
+      </a>
+      <a href="https://hopeedelman.com/motherless-daughters" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📖</span>
+        <div class="resource-link-text">
+          <strong><em>Motherless Daughters</em> by Hope Edelman</strong>
+          <span>Interview and research about how losing one's mother when young impacts identity and relationships over decades. The Facebook group has also been helpful for our members.</span>
+        </div>
+      </a>
+      <a href="https://www.penguin.com.au/books/h-is-for-hawk-9780099575450" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📖</span>
+        <div class="resource-link-text">
+          <strong><em>H is for Hawk</em> by Helen Macdonald</strong>
+          <span>A memoir about the aftermath of Helen's father's death and how she found meaning through training a hawk. Now also an excellent film though definitely a tear-jerker.</span>
+        </div>
+      </a>
+      <a href="https://www.chimamanda.com/notes-on-grief/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📖</span>
+        <div class="resource-link-text">
+          <strong><em>Notes on Grief</em> by Chimamanda Ngozi Adichie</strong>
+          <span>A short, honest book written after her father died suddenly during the pandemic.</span>
+        </div>
+      </a>
+      <a href="https://www.penguin.com.au/books/the-man-of-many-fathers-9780593800089" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📖</span>
+        <div class="resource-link-text">
+          <strong><em>The Man of Many Fathers</em> by Roy Wood Jr.</strong>
+          <span>Roy's father died when he was 16. This is a memoir about the people who stepped in and what they taught him.</span>
+        </div>
+      </a>
+      <a href="https://edition.cnn.com/all-there-is-anderson-cooper" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎧</span>
+        <div class="resource-link-text">
+          <strong><em>All There Is</em> with Anderson Cooper</strong>
+          <span>Anderson Cooper sorts through his mother's belongings after her death and talks with others about loss.</span>
+        </div>
+      </a>
+      <a href="https://www.justwatch.com/au/movie/marc-maron-from-bleak-to-dark" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎤</span>
+        <div class="resource-link-text">
+          <strong>Marc Maron: <em>From Bleak to Dark</em></strong>
+          <span>A stand-up special made after the sudden death of his partner. Streaming on Binge.</span>
+        </div>
+      </a>
+      <a href="https://comeseemeinthegoodlight.com/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎬</span>
+        <div class="resource-link-text">
+          <strong><em>Come See Me in the Good Light</em></strong>
+          <span>A documentary about poet Andrea Gibson and their partner as Andrea lives with terminal cancer.</span>
+        </div>
+      </a>
     </div>
-    <div class="accordion-item">
-      <button class="accordion-btn" onclick="toggleAccordion(this)">
-        <em>Motherless Daughters</em> — Hope Edelman
-        <span class="accordion-icon">+</span>
-      </button>
-      <div class="accordion-content">
-        <p>Interview and research about how losing one's mother in young adulthood impacts identity and relationships over decades. The facebook group has also been helpful for our members.</p>
-      </div>
-    </div>  
-    <div class="accordion-item">
-      <button class="accordion-btn" onclick="toggleAccordion(this)">
-        <em>H is for Hawk</em> — Helen Macdonald
-        <span class="accordion-icon">+</span>
-      </button>
-      <div class="accordion-content">
-        <p>A memoir about the aftermath of Helen's father's death and how she found meaning through training a hawk. Now also an excellent film though definitely a tear-jerker.</p>
-      </div>
-    </div>  
   </div>
 </section>
 
-<!-- PRACTICAL -->
-<section>
+<section id="do-something">
+  <div class="container">
+    <h2>I want to do something with my grief</h2>
+    <p>Ways to write, listen, create and reflect when you're ready to spend some time with it.</p>
+
+    <div class="resource-list">
+      <a href="https://mendpsychology.com.au/grief-notes-card-deck/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📓</span>
+        <div class="resource-link-text">
+          <strong><em>Grief Notes: Moments of Reflection for When Loving Really Hurts</em> by Janine Clarke PhD</strong>
+          <span>A deck of 50 journalling prompts to help you write and reflect on your grief. Created by a Sydney psychologist.</span>
+        </div>
+      </a>
+      <a href="https://swansongproject.co.uk/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎵</span>
+        <div class="resource-link-text">
+          <strong>The Swan Song Project</strong>
+          <span>A free UK charity that helps you write and record a song about the person you've lost. Their podcast is available anywhere.</span>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/andreagibson/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📱</span>
+        <div class="resource-link-text">
+          <strong>Andrea Gibson</strong>
+          <span>Poems about love, illness, grief and being alive. Andrea died in 2025 and the account is no longer posting, but their poems are still there.</span>
+        </div>
+      </a>
+      <a href="https://www.youtube.com/watch?v=YxaNYGeaOjc" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎵</span>
+        <div class="resource-link-text">
+          <strong><em>Thursday in the Danger Room</em>, Run the Jewels</strong>
+          <span>A song about losing a friend, with Kamasi Washington on saxophone.</span>
+        </div>
+      </a>
+      <a href="https://www.nfb.ca/film/griefwalker/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎬</span>
+        <div class="resource-link-text">
+          <strong><em>Griefwalker</em></strong>
+          <span>A documentary about Stephen Jenkinson, a palliative care worker, and what he learnt from hundreds of dying people.</span>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/lifedeathwhat/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📱</span>
+        <div class="resource-link-text">
+          <strong>Anna Lyons</strong>
+          <span>An end of life doula sharing thoughts on death, grief and her grief playlist.</span>
+        </div>
+      </a>
+      <a href="https://markmanson.net/books/subtle-art" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📖</span>
+        <div class="resource-link-text">
+          <strong><em>The Subtle Art of Not Giving a F*ck</em> by Mark Manson</strong>
+          <span>A blunt, funny book about deciding what actually matters to you.</span>
+        </div>
+      </a>
+      <a href="https://omny.fm/shows/the-imperfects-1/matt-okine-comedy-tragedy" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎧</span>
+        <div class="resource-link-text">
+          <strong><em>The Imperfects</em></strong>
+          <span>An Australian podcast about the messy, imperfect parts of being human. Start with comedian Matt Okine's episode, <em>Comedy &amp; Tragedy</em>, about losing his mum when he was 12.</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="break" class="band">
+  <div class="container">
+    <h2>I just need a break</h2>
+    <p>Sometimes you just need to laugh or switch off for a while. These have got our members through some hard days.</p>
+
+    <div class="resource-list">
+      <a href="https://www.joshjohnsoncomedy.com/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎤</span>
+        <div class="resource-link-text">
+          <strong>Josh Johnson</strong>
+          <span>Thoughtful, very funny stand-up with plenty of specials online.</span>
+        </div>
+      </a>
+      <a href="https://www.jamesacaster.com/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎤</span>
+        <div class="resource-link-text">
+          <strong>James Acaster</strong>
+          <span>Absurd, clever British stand-up.</span>
+        </div>
+      </a>
+      <a href="https://taylortomlinsoncomedy.com/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎤</span>
+        <div class="resource-link-text">
+          <strong>Taylor Tomlinson</strong>
+          <span>Sharp stand-up about mental health and growing up. Her mum died when she was young and she talks about it in her special <em>Look at You</em>.</span>
+        </div>
+      </a>
+      <a href="https://www.youtube.com/@Taskmaster" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎬</span>
+        <div class="resource-link-text">
+          <strong>Taskmaster</strong>
+          <span>Comedians compete in ridiculous tasks. There are UK, NZ and Australian versions, and plenty of it is on YouTube.</span>
+        </div>
+      </a>
+      <a href="https://www.justwatch.com/au/movie/paddington" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">🎬</span>
+        <div class="resource-link-text">
+          <strong><em>Paddington</em> and <em>Paddington 2</em></strong>
+          <span>About as comforting as films get.</span>
+        </div>
+      </a>
+      <a href="https://andyweirauthor.com/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📖</span>
+        <div class="resource-link-text">
+          <strong><em>Project Hail Mary</em> by Andy Weir</strong>
+          <span>A gripping, funny space adventure about a science teacher who wakes up alone on a spaceship. Now also a film.</span>
+        </div>
+      </a>
+      <a href="https://www.terrypratchettbooks.com/books/guards-guards/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📖</span>
+        <div class="resource-link-text">
+          <strong><em>Guards! Guards!</em> by Terry Pratchett</strong>
+          <span>A good place to start with the funny Discworld books. Death is a recurring character, but he's oddly comforting.</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="how-they-died">
+  <div class="container">
+    <h2>Support for how your parent died</h2>
+    <p>Some losses come with their own particular challenges. These services understand them. If something helped you, let us know so we can add it.</p>
+
+    <div class="resource-list">
+      <a href="https://standbysupport.com.au/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📞</span>
+        <div class="resource-link-text">
+          <strong>StandBy Support After Suicide: 1300 727 247</strong>
+          <span>Free support for anyone bereaved by suicide, by phone or in person. Available 6am to 10pm, 7 days.</span>
+        </div>
+      </a>
+      <a href="https://www.canteen.org.au/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">💬</span>
+        <div class="resource-link-text">
+          <strong>Canteen</strong>
+          <span>Free counselling and grief programs for 12 to 25 year olds whose parent died of cancer.</span>
+        </div>
+      </a>
+      <a href="https://www.cancercouncil.com.au/cancer-information/advanced-cancer/grief/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📞</span>
+        <div class="resource-link-text">
+          <strong>Cancer Council: 13 11 20</strong>
+          <span>Talk to a nurse about grief after a cancer death, and get referrals to local support. Includes the free Understanding Grief booklet.</span>
+        </div>
+      </a>
+      <a href="https://www.act.gov.au/health/end-of-life-and-palliative-care/voluntary-assisted-dying-in-the-act" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📄</span>
+        <div class="resource-link-text">
+          <strong>ACT Health: voluntary assisted dying</strong>
+          <span>How voluntary assisted dying works in the ACT, including support for families and grief services.</span>
+        </div>
+      </a>
+      <a href="https://www.gogentleaustralia.org.au/" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📄</span>
+        <div class="resource-link-text">
+          <strong>Go Gentle Australia</strong>
+          <span>Information about voluntary assisted dying across Australia.</span>
+        </div>
+      </a>
+      <a href="https://www.penguin.com.au/books/die-wise-9781583949733" class="resource-link" target="_blank" rel="noopener">
+        <span class="resource-link-icon">📖</span>
+        <div class="resource-link-text">
+          <strong><em>Die Wise</em> by Stephen Jenkinson</strong>
+          <span>A former palliative care worker on what it means to die well. Our members have found it helpful when a parent was considering voluntary assisted dying.</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="practical" class="band">
   <div class="container">
     <h2>Practical support</h2>
     <p>Sometimes grief intersects with practical matters that nobody prepares you for. These resources can help.</p>
@@ -155,8 +376,8 @@
       <a href="https://www.servicesaustralia.gov.au/what-to-do-when-someone-dies?context=60101" class="resource-link" target="_blank" rel="noopener">
         <span class="resource-link-icon">📄</span>
         <div class="resource-link-text">
-          <strong>Services Austrlia - what to do when someone dies</strong>
-          <span>Step-by-step guide of what to do and how to manage the adminsitration.</span>
+          <strong>Services Australia - what to do when someone dies</strong>
+          <span>Step-by-step guide to what to do and how to manage the administration.</span>
         </div>
       </a>
       <a href="https://my.gov.au/en/services/health-and-disability/when-someone-close-to-you-dies/support-you-can-get/payments-and-managing-your-money-when-a-loved-one-dies" class="resource-link" target="_blank" rel="noopener">
@@ -171,7 +392,7 @@
 </section>
 
 <!-- SUGGEST A RESOURCE -->
-<section class="band">
+<section>
   <div class="container" style="text-align: center; max-width: 560px;">
     <h2>Know something we've missed?</h2>
     <p>This list is curated by our community. If you've found something helpful that isn't listed here, we'd love to hear about it!</p>
@@ -210,7 +431,6 @@
 
 <script>
   function toggleNav() { document.getElementById('nav-links').classList.toggle('open'); }
-  function toggleAccordion(btn) { btn.closest('.accordion-item').classList.toggle('open'); }
   document.querySelectorAll('.nav-links a').forEach(link => { if (link.href === window.location.href) link.classList.add('active'); });
 </script>
 </body>

@@ -563,3 +563,27 @@ section {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* --- Resources jump links --- */
+.jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.jump-links a {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  background: var(--white);
+  border: 1px solid var(--linen);
+  border-radius: 999px;
+  color: var(--charcoal);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+.jump-links a:hover { border-color: var(--sage); color: var(--charcoal); }
+
+section[id] { scroll-margin-top: 72px; }
