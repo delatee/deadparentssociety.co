@@ -29,7 +29,26 @@
   <div class="container">
     <p class="hero-eyebrow">Upcoming sessions</p>
     <h1>Come and sit with us</h1>
-    <p class="hero-lead">Sessions run monthly in Canberra. They're free, informal, and you don't need to book ahead, though we love knowing you're coming.</p>
+    <p class="hero-lead">Sessions run monthly in Canberra, Sydney, Melbourne and online. They're free, informal, and you don't need to book ahead, though we love knowing you're coming.</p>
+    <p class="location-prompt">Where would you like to join us?</p>
+    <div class="location-picker" role="group" aria-label="Choose a location">
+      <button class="location-option active" aria-pressed="true" data-location="canberra" onclick="selectLocation('canberra')">
+        <strong>Canberra</strong>
+        <span>Third Wednesday, 5:30pm</span>
+      </button>
+      <button class="location-option" aria-pressed="false" data-location="online" onclick="selectLocation('online')">
+        <strong>Online</strong>
+        <span>Starting February 2027</span>
+      </button>
+      <button class="location-option" aria-pressed="false" data-location="sydney" onclick="selectLocation('sydney')">
+        <strong>Sydney</strong>
+        <span>Starting February 2027</span>
+      </button>
+      <button class="location-option" aria-pressed="false" data-location="melbourne" onclick="selectLocation('melbourne')">
+        <strong>Melbourne</strong>
+        <span>Starting February 2027</span>
+      </button>
+    </div>
   </div>
 </section>
 
@@ -39,147 +58,747 @@
   </svg>
 </div>
 
-<!-- UPCOMING / PAST SESSIONS -->
-<section class="band">
+<!-- SESSIONS BY LOCATION -->
+<section class="band" id="sessions">
   <div class="container">
-    <h2>Canberra — 2026</h2>
-    <p>Sessions are held on the third Wednesday of the month unless otherwise noted. Sessions run 5:30–6:30pm at Monster Bar at Ovolo Nishi. We meet at the long green table by the Edinburgh Avenue entrance. All sessions are free to attend and we encourage you to buy yourself a beverage.</p>
+    <div class="location-panel" id="canberra-panel" data-location="canberra">
+      <h2>Canberra</h2>
+      <p>Sessions are held on the third Wednesday of the month unless otherwise noted. Sessions run 5:30–6:30pm at Monster Bar at Ovolo Nishi. We meet at the long green table by the Edinburgh Avenue entrance. All sessions are free to attend and we encourage you to buy yourself a beverage.</p>
 
-    <div class="session-tabs" role="tablist">
-      <button class="session-tab active" role="tab" aria-selected="true" aria-controls="upcoming-panel" id="upcoming-tab" onclick="switchSessionTab('upcoming')">Upcoming</button>
-      <button class="session-tab" role="tab" aria-selected="false" aria-controls="past-panel" id="past-tab" onclick="switchSessionTab('past')">Past</button>
+      <div class="session-tabs" role="tablist">
+        <button class="session-tab active" role="tab" aria-selected="true" aria-controls="canberra-upcoming" id="canberra-upcoming-tab" onclick="switchSessionTab('canberra', 'upcoming')">Upcoming</button>
+        <button class="session-tab" role="tab" aria-selected="false" aria-controls="canberra-past" id="canberra-past-tab" onclick="switchSessionTab('canberra', 'past')">Past</button>
+      </div>
+
+      <div class="session-list" id="canberra-upcoming" role="tabpanel" aria-labelledby="canberra-upcoming-tab">
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">20</div>
+            <div class="month">Jan</div>
+          </div>
+          <div class="session-info">
+            <h3>Grief and the body</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">17</div>
+            <div class="month">Feb</div>
+          </div>
+          <div class="session-info">
+            <h3>Show and tell</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">17</div>
+            <div class="month">Mar</div>
+          </div>
+          <div class="session-info">
+            <h3>Is my grief normal?</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">21</div>
+            <div class="month">Apr</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">19</div>
+            <div class="month">May</div>
+          </div>
+          <div class="session-info">
+            <h3>Impacts of grief on other relationships</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">16</div>
+            <div class="month">Jun</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">21</div>
+            <div class="month">Jul</div>
+          </div>
+          <div class="session-info">
+            <h3>Who am I now?</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">18</div>
+            <div class="month">Aug</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">15</div>
+            <div class="month">Sep</div>
+          </div>
+          <div class="session-info">
+            <h3>The many emotions of grief</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">20</div>
+            <div class="month">Oct</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">17</div>
+            <div class="month">Nov</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">15</div>
+            <div class="month">Dec</div>
+          </div>
+          <div class="session-info">
+            <h3>Making hard days bearable</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+      </div>
+
+      <div class="session-list" id="canberra-past" role="tabpanel" aria-labelledby="canberra-past-tab" hidden>
+
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">16</div>
+            <div class="month">Dec</div>
+          </div>
+          <div class="session-info">
+            <h3>Managing significant days</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">18</div>
+            <div class="month">Nov</div>
+          </div>
+          <div class="session-info">
+            <h3>Remembering and forgetting</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">21</div>
+            <div class="month">Oct</div>
+          </div>
+          <div class="session-info">
+            <h3>Making peace with the unknowable</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">16</div>
+            <div class="month">Sep</div>
+          </div>
+          <div class="session-info">
+            <h3>Sharing resources that have helped us in our grief</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">19</div>
+            <div class="month">Aug</div>
+          </div>
+          <div class="session-info">
+            <h3><s>Sharing resources that have helped us in our grief</s> - Cancelled</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">15</div>
+            <div class="month">Jul</div>
+          </div>
+          <div class="session-info">
+            <h3>How to talk about your parent now</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">17</div>
+            <div class="month">Jun</div>
+          </div>
+          <div class="session-info">
+            <h3>Navigating romantic relationships</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">6</div>
+            <div class="month">May</div>
+          </div>
+          <div class="session-info">
+            <h3>Secondary losses</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">15</div>
+            <div class="month">Apr</div>
+          </div>
+          <div class="session-info">
+            <h3>Show and tell</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">25</div>
+            <div class="month">Mar</div>
+          </div>
+          <div class="session-info">
+            <h3>Coping strategies</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">25</div>
+            <div class="month">Feb</div>
+          </div>
+          <div class="session-info">
+            <h3>What surprised me on my grief journey?</h3>
+            <p>5:30pm · Monster Ovolo Nishi · Free</p>
+          </div>
+        </div>
+
+      </div>
     </div>
 
-    <div class="session-list" id="upcoming-panel" role="tabpanel" aria-labelledby="upcoming-tab">
+    <div class="location-panel" id="online-panel" data-location="online" hidden>
+      <h2>Online</h2>
+      <p>Online sessions start in February 2027. Dates and times are coming soon. All sessions are free, and we'll email you a link to join. To get the link, email us at <a href="mailto:dps.canberra@gmail.com">dps.canberra@gmail.com</a>.</p>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">21</div>
-          <div class="month">Oct</div>
-        </div>
-        <div class="session-info">
-          <h3>Making peace with the unknowable</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
-        </div>
-        <a href="join.html" class="btn btn-primary">I'm coming</a>
+      <div class="session-tabs" role="tablist">
+        <button class="session-tab active" role="tab" aria-selected="true" aria-controls="online-upcoming" id="online-upcoming-tab" onclick="switchSessionTab('online', 'upcoming')">Upcoming</button>
+        <button class="session-tab" role="tab" aria-selected="false" aria-controls="online-past" id="online-past-tab" onclick="switchSessionTab('online', 'past')">Past</button>
       </div>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">18</div>
-          <div class="month">Nov</div>
+      <div class="session-list" id="online-upcoming" role="tabpanel" aria-labelledby="online-upcoming-tab">
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Feb</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Show and tell</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
         </div>
-        <div class="session-info">
-          <h3>Remembering and forgetting</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Mar</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Is my grief normal?</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
         </div>
-        <a href="join.html" class="btn btn-primary">I'm coming</a>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Apr</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">May</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Impacts of grief on other relationships</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Jun</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Jul</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Who am I now?</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Aug</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Sep</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>The many emotions of grief</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Oct</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Nov</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Dec</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Making hard days bearable</h3>
+            <p>Details coming soon · Online · Free · We'll email you the link</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
       </div>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">16</div>
-          <div class="month">Dec</div>
-        </div>
-        <div class="session-info">
-          <h3>Managing significant days</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
-        </div>
-        <a href="join.html" class="btn btn-primary">I'm coming</a>
-      </div>
+      <div class="session-list" id="online-past" role="tabpanel" aria-labelledby="online-past-tab" hidden>
 
+        <p>No past sessions yet. Our first online session is in February 2027.</p>
+
+      </div>
     </div>
 
-    <div class="session-list" id="past-panel" role="tabpanel" aria-labelledby="past-tab" hidden>
+    <div class="location-panel" id="sydney-panel" data-location="sydney" hidden>
+      <h2>Sydney</h2>
+      <p>Sydney sessions start in February 2027. Dates, times and the venue are coming soon. All sessions are free to attend.</p>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">16</div>
-          <div class="month">Sep</div>
-        </div>
-        <div class="session-info">
-          <h3>Sharing resources that have helped us in our grief</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
-        </div>
+      <div class="session-tabs" role="tablist">
+        <button class="session-tab active" role="tab" aria-selected="true" aria-controls="sydney-upcoming" id="sydney-upcoming-tab" onclick="switchSessionTab('sydney', 'upcoming')">Upcoming</button>
+        <button class="session-tab" role="tab" aria-selected="false" aria-controls="sydney-past" id="sydney-past-tab" onclick="switchSessionTab('sydney', 'past')">Past</button>
       </div>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">19</div>
-          <div class="month">Aug</div>
+      <div class="session-list" id="sydney-upcoming" role="tabpanel" aria-labelledby="sydney-upcoming-tab">
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Feb</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Show and tell</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
         </div>
-        <div class="session-info">
-          <h3><s>Sharing resources that have helped us in our grief</s> - Cancelled</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Mar</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Is my grief normal?</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
         </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Apr</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">May</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Impacts of grief on other relationships</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Jun</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Jul</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Who am I now?</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Aug</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Sep</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>The many emotions of grief</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Oct</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Nov</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Dec</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Making hard days bearable</h3>
+            <p>Details coming soon · Sydney · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
       </div>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">15</div>
-          <div class="month">Jul</div>
-        </div>
-        <div class="session-info">
-          <h3>How to talk about your parent now</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
-        </div>
+      <div class="session-list" id="sydney-past" role="tabpanel" aria-labelledby="sydney-past-tab" hidden>
+
+        <p>No past sessions yet. Our first Sydney session is in February 2027.</p>
+
+      </div>
+    </div>
+
+    <div class="location-panel" id="melbourne-panel" data-location="melbourne" hidden>
+      <h2>Melbourne</h2>
+      <p>Melbourne sessions start in February 2027. Dates, times and the venue are coming soon. All sessions are free to attend.</p>
+
+      <div class="session-tabs" role="tablist">
+        <button class="session-tab active" role="tab" aria-selected="true" aria-controls="melbourne-upcoming" id="melbourne-upcoming-tab" onclick="switchSessionTab('melbourne', 'upcoming')">Upcoming</button>
+        <button class="session-tab" role="tab" aria-selected="false" aria-controls="melbourne-past" id="melbourne-past-tab" onclick="switchSessionTab('melbourne', 'past')">Past</button>
       </div>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">17</div>
-          <div class="month">Jun</div>
+      <div class="session-list" id="melbourne-upcoming" role="tabpanel" aria-labelledby="melbourne-upcoming-tab">
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Feb</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Show and tell</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
         </div>
-        <div class="session-info">
-          <h3>Navigating romantic relationships</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Mar</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Is my grief normal?</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
         </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Apr</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">May</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Impacts of grief on other relationships</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Jun</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Jul</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Who am I now?</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Aug</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Sep</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>The many emotions of grief</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Oct</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Nov</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Group's choice: we'll pick the theme together</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
+        <div class="session-card">
+          <div class="session-date">
+            <div class="day">Dec</div>
+            <div class="month">2027</div>
+          </div>
+          <div class="session-info">
+            <h3>Making hard days bearable</h3>
+            <p>Details coming soon · Melbourne · Free</p>
+          </div>
+          <a href="join.html" class="btn btn-primary">I'm coming</a>
+        </div>
+
       </div>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">6</div>
-          <div class="month">May</div>
-        </div>
-        <div class="session-info">
-          <h3>Secondary losses</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
-        </div>
-      </div>
+      <div class="session-list" id="melbourne-past" role="tabpanel" aria-labelledby="melbourne-past-tab" hidden>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">15</div>
-          <div class="month">Apr</div>
-        </div>
-        <div class="session-info">
-          <h3>Show and tell</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
-        </div>
-      </div>
+        <p>No past sessions yet. Our first Melbourne session is in February 2027.</p>
 
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">25</div>
-          <div class="month">Mar</div>
-        </div>
-        <div class="session-info">
-          <h3>Coping strategies</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
-        </div>
       </div>
-
-      <div class="session-card">
-        <div class="session-date">
-          <div class="day">25</div>
-          <div class="month">Feb</div>
-        </div>
-        <div class="session-info">
-          <h3>What surprised me on my grief journey?</h3>
-          <p>5:30pm · Monster Ovolo Nishi · Free</p>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -287,10 +906,10 @@
   </div>
 </section>
 
-<!-- NOT IN CANBERRA -->
+<!-- NOT NEAR A GROUP -->
 <section>
   <div class="container" style="text-align: center; max-width: 560px;">
-    <h2>Not in Canberra?</h2>
+    <h2>Not near a group?</h2>
     <p>We're working on expanding nationally. If you'd like to bring DPS to your city, we'd love to support you.</p>
     <a href="start-a-group.html" class="btn btn-primary">Start a group in your city</a>
   </div>
@@ -328,19 +947,30 @@
 <script>
   function toggleNav() { document.getElementById('nav-links').classList.toggle('open'); }
   function toggleAccordion(btn) { btn.closest('.accordion-item').classList.toggle('open'); }
-  function switchSessionTab(which) {
-    const upcomingPanel = document.getElementById('upcoming-panel');
-    const pastPanel = document.getElementById('past-panel');
-    const upcomingTab = document.getElementById('upcoming-tab');
-    const pastTab = document.getElementById('past-tab');
+  function switchSessionTab(loc, which) {
     const showUpcoming = which === 'upcoming';
-    upcomingPanel.hidden = !showUpcoming;
-    pastPanel.hidden = showUpcoming;
+    const upcomingTab = document.getElementById(loc + '-upcoming-tab');
+    const pastTab = document.getElementById(loc + '-past-tab');
+    document.getElementById(loc + '-upcoming').hidden = !showUpcoming;
+    document.getElementById(loc + '-past').hidden = showUpcoming;
     upcomingTab.classList.toggle('active', showUpcoming);
     pastTab.classList.toggle('active', !showUpcoming);
     upcomingTab.setAttribute('aria-selected', showUpcoming);
     pastTab.setAttribute('aria-selected', !showUpcoming);
   }
+  function selectLocation(loc, scroll = true) {
+    if (!document.getElementById(loc + '-panel')) return;
+    switchSessionTab(loc, 'upcoming');
+    document.querySelectorAll('.location-panel').forEach(p => { p.hidden = p.dataset.location !== loc; });
+    document.querySelectorAll('.location-option').forEach(b => {
+      const on = b.dataset.location === loc;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on);
+    });
+    history.replaceState(null, '', '#' + loc);
+    if (scroll) document.getElementById('sessions').scrollIntoView({ behavior: 'smooth' });
+  }
+  if (location.hash) selectLocation(location.hash.slice(1), false);
   document.querySelectorAll('.nav-links a').forEach(link => { if (link.href === window.location.href) link.classList.add('active'); });
 </script>
 </body>
